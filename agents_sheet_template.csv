@@ -1,0 +1,8 @@
+Customer,Month,LoginID,AgentID,Agent,Status,Role,Dep
+Rupee112,2026-12,45201,45201,ROUNAK KUMAR,Enabled,Agent,Collection
+Rupee112,2026-12,45202,45202,ALOK SHAH,Disabled,Agent,CS
+Rupee112,2026-12,45205,45205,test,Enabled,Supervisor,CS
+Rupee112,2026-12,45208,45208,test2,Enabled,Supervisor,Collection
+salary112,2026-12,46001,46001,PRIYA SHARMA,Enabled,Agent,Collection
+salary112,2026-12,46002,46002,NEHA GUPTA,Enabled,Agent,CS
+salary112,2026-12,46010,46010,VIKAS ROY,Enabled,Supervisor,Collection
